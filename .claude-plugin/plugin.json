@@ -1,8 +1,17 @@
 {
   "name": "professional-guidance-authority",
+  "displayName": "סמכות מקצועית בהדרכה",
   "version": "1.0.0",
-  "description": "סמכות מקצועית בהדרכה. חשיבה משותפת על שיח סמכותי ודמוקרטי במצבים מורכבים בהדרכה.",
+  "description": "חשיבה משותפת על שיח סמכותי ודמוקרטי במצבים מורכבים בהדרכה.",
   "author": {
     "name": "הילה ענבר"
-  }
+  },
+  "keywords": [
+    "סמכות מקצועית בהדרכה",
+    "הדרכה חינוכית",
+    "גיל הרך",
+    "שיח דמוקרטי",
+    "מעונות יום"
+  ],
+  "repository": "https://github.com/hilainbarecc-byte/professional-guidance-authority"
 }
